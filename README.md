@@ -1,5 +1,3 @@
-<img width="1011" height="741" alt="image" src="https://github.com/user-attachments/assets/00a53cec-1c5a-4c73-bec0-42e169854ff5" /># delete-by-extension-from-folder
-
 Скрипт для сортировки файлов по содержимому.
 <img width="1011" height="741" alt="image" src="https://github.com/user-attachments/assets/a9ba8179-ca50-4622-86e4-a85174d1cc89" />
 
