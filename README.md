@@ -1,6 +1,7 @@
-# delete-by-extension-from-folder
+<img width="1011" height="741" alt="image" src="https://github.com/user-attachments/assets/00a53cec-1c5a-4c73-bec0-42e169854ff5" /># delete-by-extension-from-folder
 
 Скрипт для сортировки файлов по содержимому.
+<img width="1011" height="741" alt="image" src="https://github.com/user-attachments/assets/a9ba8179-ca50-4622-86e4-a85174d1cc89" />
 
 Работает с PDF, DOCX, JPG, PNG. Раскладывает файлы по папкам в зависимости от того, что внутри: договор, счёт, паспорт, транспортная накладная, фото машины и т.д.  
 Если включить OCR, распознаёт текст даже на картинках.
