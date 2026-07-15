@@ -1,5 +1,4 @@
 Скрипт для сортировки файлов по содержимому.
-<img width="1011" height="741" alt="image" src="https://github.com/user-attachments/assets/a9ba8179-ca50-4622-86e4-a85174d1cc89" />
 
 Работает с PDF, DOCX, JPG, PNG. Раскладывает файлы по папкам в зависимости от того, что внутри: договор, счёт, паспорт, транспортная накладная, фото машины и т.д.  
 Если включить OCR, распознаёт текст даже на картинках.
@@ -46,6 +45,7 @@ pip install -r requirements.txt
 ```bash
 python main.py
 ```
+<img width="1011" height="741" alt="Снимок" src="https://github.com/user-attachments/assets/921fc278-0575-4914-a911-12142f44e843" />
 
 Откроется окно с интерфейсом.
 
