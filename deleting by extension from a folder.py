@@ -700,4 +700,10 @@ class FileSorter:
                 self._log(f"Ошибка удаления: {path} ({e})")
         self._log(f"Удалено: {deleted}")
         self.btn_delete.config(state="disabled")
-        self.c
+        self.copied_files = []
+
+
+if __name__ == "__main__":
+    root = tk.Tk()
+    app = FileSorter(root)
+    root.mainloop()
